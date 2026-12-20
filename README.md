@@ -28,7 +28,7 @@ Tecnologias identificadas nos materiais públicos deste perfil:
 ![Active Directory](https://img.shields.io/badge/Active_Directory-3766AB?style=for-the-badge&logo=microsoft&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
 
-**Linguagens nos repositórios públicos:** PowerShell e Markdown. O GitHub pode levar algum tempo para atualizar a detecção de linguagens após a integração das alterações.
+**Linguagens identificadas:** Markdown no repositório do perfil e PowerShell no Gist público. O script PowerShell está sendo organizado para revisão antes de ser adicionado ao repositório.
 
 ## 🚀 Projetos em destaque
 
