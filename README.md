@@ -4,33 +4,43 @@
 
 ### Técnico de Informática N2 | Suporte Técnico
 
-Atuação em suporte técnico com foco na análise e resolução de incidentes.<br>
-Neste perfil, organizo meus estudos e projetos relacionados à infraestrutura de TI.
+📍 Belém, Pará, Brasil
+
+Atuo com suporte técnico N2 e tenho interesse em infraestrutura de TI,
+Active Directory e automação com PowerShell.
 
 [![GitHub](https://img.shields.io/badge/GitHub-BrunoPantoja-181717?style=for-the-badge&logo=github)](https://github.com/BrunoPantoja)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Perfil_profissional-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/bruno-pantoja-81b960287/)
 
 </div>
 
 ---
 
-## 👨‍💻 Apresentação
+## 👨‍💻 Sobre mim
 
-Sou **Técnico de Informática N2** e trabalho com **suporte técnico**. Tenho interesse em documentar e compartilhar projetos e aprendizados ligados à infraestrutura de TI, ao Active Directory e à automação com PowerShell.
+Sou **Técnico de Informática N2**, com atuação em suporte técnico. Uso este espaço para organizar e documentar soluções e aprendizados relacionados à infraestrutura de TI, ao gerenciamento de contas no Active Directory e à automação.
 
-## 🧰 Áreas e tecnologias
+## 🧰 Tecnologias e ferramentas
 
-Os temas abaixo foram informados para este portfólio. Como ainda não há repositórios técnicos públicos acessíveis, eles não representam tecnologias verificadas em projetos publicados.
+Tecnologias identificadas nos materiais públicos deste perfil:
 
-![Suporte Técnico N2](https://img.shields.io/badge/Suporte_Técnico-N2-2563EB?style=for-the-badge)
-![Infraestrutura de TI](https://img.shields.io/badge/Infraestrutura-de_TI-0F766E?style=for-the-badge)
-![Active Directory](https://img.shields.io/badge/Active_Directory-Em_destaque-5B5FC7?style=for-the-badge&logo=microsoft)
-![PowerShell](https://img.shields.io/badge/PowerShell-Automa%C3%A7%C3%A3o-2671BE?style=for-the-badge&logo=powershell)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
+![Active Directory](https://img.shields.io/badge/Active_Directory-3766AB?style=for-the-badge&logo=microsoft&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
+
+**Linguagens identificadas:** Markdown no repositório do perfil e PowerShell no Gist público. O script PowerShell está sendo organizado para revisão antes de ser adicionado ao repositório.
 
 ## 🚀 Projetos em destaque
 
-No momento, o único repositório público acessível é este perfil. Ainda não há repositórios de projetos de infraestrutura, Active Directory ou PowerShell para apresentar como trabalho publicado.
+- **[Menu de gerenciamento do Active Directory (Gist)](https://gist.github.com/BrunoPantoja/aa36747f633868e34ccf25f11e01d5f2)** — script PowerShell público para operações básicas de gerenciamento de contas.
 
-À medida que os projetos forem publicados, esta seção poderá destacar seus objetivos, contexto, instruções de uso e exemplos — sem expor dados ou informações sensíveis.
+## 🚧 PORTFÓLIO EM CONSTRUÇÃO
+
+> Estou organizando e documentando meus projetos<br>
+> para compartilhar soluções práticas de suporte<br>
+> técnico N2, infraestrutura de TI e automação.<br>
+> Em breve, novos projetos e documentações<br>
+> estarão disponíveis aqui.
 
 ## 📊 Estatísticas do GitHub
 
@@ -42,13 +52,12 @@ No momento, o único repositório público acessível é este perfil. Ainda não
 
 </div>
 
-## 🔗 Links profissionais
+## 🔗 Contato profissional
 
-- [GitHub — BrunoPantoja](https://github.com/BrunoPantoja)
+- [LinkedIn](https://www.linkedin.com/in/bruno-pantoja-81b960287/)
+- [GitHub](https://github.com/BrunoPantoja)
+- [Gist: gerenciamento do Active Directory](https://gist.github.com/BrunoPantoja/aa36747f633868e34ccf25f11e01d5f2)
 
-## 📝 Próximas melhorias para os repositórios
+## 🔄 Atualização do portfólio
 
-- Publicar e fixar repositórios separados para projetos de infraestrutura, Active Directory e automação com PowerShell.
-- Adicionar a cada projeto um README com objetivo, pré-requisitos, configuração, exemplos de uso e limitações.
-- Organizar scripts e documentação em pastas claras; incluir instruções de validação e, quando fizer sentido, exemplos de entrada e saída.
-- Remover ou substituir nomes de usuários, endereços, domínios, credenciais e outros dados reais antes de publicar exemplos.
+Uma GitHub Action pode, em uma agenda ou execução manual, consultar os repositórios públicos e abrir uma pull request com atualizações na lista de projetos — sem gravar diretamente na branch principal. Essa automação ainda não foi criada. Para abrir PRs, use somente `contents: write` e `pull-requests: write`; não são necessários segredos pessoais nem permissões de administração.
